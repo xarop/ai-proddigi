@@ -17,7 +17,14 @@ Copy `.env.example` and configure optional secrets as needed:
 ```bash
 VIMEO_ACCESS_TOKEN=""   # Optional Vimeo API personal access token
 VIMEO_SHOWCASE_ID=""    # Optional Vimeo Showcase / Album ID
+PUBLIC_WEB3FORMS_KEY="" # Public Web3Forms access key, required at build time
 ```
+
+The contact form submits directly to Web3Forms. Configure the public access key
+before building or running the development server; without it, the form displays
+an error and invites visitors to contact the studio by email. For GitHub Pages,
+configure the `PUBLIC_WEB3FORMS_KEY` repository Actions secret. This key is
+embedded in the public site and is not a private credential.
 
 ## Development & Build
 

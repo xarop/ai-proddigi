@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 export default defineConfig(() => {
   return {
     base: './',
+    envPrefix: ['VITE_', 'PUBLIC_'],
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
